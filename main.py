@@ -2,10 +2,12 @@ import os
 
 
 def build_sentence():
-    opening = "You have a laugh that some tired heart out there"
-    image = "would recognize as home"
-    closing = "even having never heard it"
-    return opening + " " + image + ", " + closing + "."
+    beats = [
+        "Somewhere a bus driver waited one extra second for a runner today",
+        "and that tiny mercy is now quietly looking for its next person",
+        "so consider yourself found",
+    ]
+    return ", ".join(beats) + "."
 
 
 def check_sentence(text):
